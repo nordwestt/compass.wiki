@@ -12,6 +12,13 @@ This is a little bit different for each platform:
 
 #### Windows
 
+The easy way is to run this command in Powershell:
+```bash
+[System.Environment]::SetEnvironmentVariable('OLLAMA_HOST', '0.0.0.0:11434', 'User')
+```
+
+Alternatively, you can follow these steps:
+
 1. Open the Settings (Windows 11) or Control Panel (Windows 10), and search for Environment Variables.
 ![image](https://github.com/user-attachments/assets/3905d958-1de4-40f6-b30f-29e88d01a7a6)
 2. Click on Edit environment variables for your account.
